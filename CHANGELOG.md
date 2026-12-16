@@ -2,6 +2,8 @@
 
 ## UNRELEASED
 
+-   **SECURITY** Update serde_json to `1.0.157`, which includes a fix to [RUSTSEC-2026-0650](https://rustsec.org/advisories/RUSTSEC-2026-0650).
+
 -   Update matrix-rust-sdk to `0.20.0`, which includes the following changes relavent to these bindings:
 
     -   matrix-sdk-crypto:
@@ -67,6 +69,8 @@
             struct, which is now `SqliteConnectionsInner`) that will ensure SQLite
             connections are properly dropped in the correct runtime.
             ([#7286](https://github.com/matrix-org/matrix-rust-sdk/pull/7286))
+
+-   Various other dependency updates.
 
 ## v0.7.0 - 2026-11-11
 
