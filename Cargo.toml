@@ -25,7 +25,7 @@ tracing = ["dep:tracing-subscriber"]
 
 [dependencies]
 matrix-sdk-common = { features = ["js"] , version = "0.20.1" }
-matrix-sdk-sqlite = { features = ["crypto-store"] , version = "0.20.1" }
+matrix-sdk-sqlite = { features = ["crypto-store"], default-features = false, version = "0.20.1" }
 napi = { version = "2.16.17", default-features = false, features = ["napi8", "tokio_rt"] }
 napi-derive = "2.16.13"
 ahash = "0.8.11"

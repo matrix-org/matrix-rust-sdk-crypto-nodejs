@@ -2,6 +2,8 @@
 
 ## UNRELEASED
 
+-   Exclude unused features from the `matrix-sdk-sqlite` crate in the built library. [#121](https://github.com/matrix-org/matrix-rust-sdk-crypto-nodejs/pull/121)
+
 ## v0.8.0 - 2026-12-17
 
 -   **SECURITY** Update matrix-rust-sdk to `0.20.1`, which includes fixes for the following advisories:
