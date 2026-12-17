@@ -2,6 +2,8 @@
 
 ## UNRELEASED
 
+## v0.8.0 - 2026-12-17
+
 -   **SECURITY** Update matrix-rust-sdk to `0.20.1`, which includes fixes for the following advisories:
 
         -   MATRIXSEC-2026-1882 (Critical, [GHSA-f7mj-mq4w-h54w](https://github.com/matrix-org/matrix-rust-sdk/security/advisories/GHSA-f7mj-mq4w-h54w))
